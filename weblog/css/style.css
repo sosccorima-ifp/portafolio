@@ -1,0 +1,113 @@
+body{
+    background: rgb(245, 226, 229);
+    text-align: center;
+    font-family: "Noto Sans Chakma", sans-serif;
+    background-image: url('../img/Aura.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.cap,.cos,.peu {
+    margin: auto;
+    overflow: hidden;
+}
+
+h1,h2 {
+    margin: auto;
+    padding:10px 20px 0 0px;
+    font-family: "Noto Sans Chakma", sans-serif;
+}
+
+h1 {
+    background: rgb(253, 206, 214);
+    font-size: 80px;
+    font-weight: 400;
+    color:white;
+    font-family: "Schoolbell", cursive;
+    font-style: normal;
+}
+
+h2{
+    background: rgb(253, 206, 214);
+    font-size: 20px;
+}
+
+menu {
+    background: rgb(255, 215, 221);
+    font-size: 16px;
+}
+nav{
+    background: rgb(250, 212, 219);
+    height: 400px;
+    width: 25%;
+    float: left;
+}
+
+main{
+    background: rgb(251, 234, 237);
+    height: 600px;
+    width: 50%;
+    float: left;
+    overflow: scroll;
+}
+
+aside{
+    background: rgb(255, 245, 247);
+    height: 400px;
+    width: 25%;
+    float: left;
+}
+
+img{
+    width: 100%;
+    height: 300px;
+    background: white;
+    
+}
+
+h3{
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing:10% ;
+}
+
+p{
+    text-align: justify;
+}
+
+article {
+    margin-bottom: 48px;
+}
+li{
+    list-style-type: none;
+
+}
+
+a{
+    margin: 10px;
+    text-decoration: none;
+    background: #f4e6ed;
+    display: block;
+    border-radius: 10%;
+}
+
+.cos, img{
+    height: 960px;
+}
+
+.p{
+    line-height: 50;
+    font-weight: 100%;
+}
+
+a:hover{
+    background: yellow;
+    display: block;
+}
+
+.rayitas {
+    width: 100%;
+    height: 700px;
+    background: url(../img/patron.png);
+}

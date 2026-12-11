@@ -1,0 +1,363 @@
+body{
+  font-family: "Noto Sans", sans-serif;
+  font-size: 14px;
+}
+
+
+.header{
+    height: 174px;
+}
+
+.stories{
+    height: 108px;
+    padding: 35px;
+    text-align: center;
+}
+
+.entrades{
+    width: 1710px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.foto{
+    height: 83px;
+    width: 83px;
+    background: white;
+    border-radius: 50%;
+    background-size: 90%;
+    position: relative;
+}
+.foto:before{
+    content: "";
+    display: block;
+    height: 89px;
+    width: 89px;
+    background: conic-gradient(
+    from 225deg,#feda77 0%,#f58529 25%,#dd2a7b 50%,#8134af 75%, #515bd4 100%
+  );
+    border-radius: 50%;
+    opacity: 50%;
+    position: absolute;
+    top: -3px;
+    left: -3px;
+    z-index: -1;
+}
+
+.foto:after{
+    content: "";
+    display: block;
+    height: 95px;
+    width: 95.px;
+    background: rgb(25, 0, 255);
+    border-radius: 50%;
+    position: absolute;
+    top: -6px;
+    left: -6px;
+}
+
+.nom{
+    margin: 4px;
+    height: 24px;
+    width: 83px;
+    background: white;
+    line-height: 24px;
+    text-align: center;
+}
+
+.people{
+    height: 108px;
+    width: 83px;
+    display: inline-block;
+    margin:0 20px;
+    opacity: 70%;
+}
+
+.people:hover{
+    opacity: 100%;
+}
+
+.silvana{
+    background-image: url(../img/17silvana.jpg);
+    background-position: 2px -10px;
+}
+
+.melanie{
+    background-image: url(../img/15melanie.jpg);
+    background-position: 0px -10px;
+}
+
+.mafer{
+    background-image: url(../img/05mafer.jpg);
+    background-position: 3px -10px;
+}
+
+.mariam{
+    background-image: url(../img/12mariam.jpg);
+    background-position: 2px -11px;
+}
+
+.alicia{
+    background-image: url(../img/11alicia.jpg);
+    background-position: 3px -11px;
+}
+
+.juanma{
+    background-image: url(../img/10juanma.jpg);
+    background-position: 2px -8px;
+}
+
+.marc{
+    background-image: url(../img/07marc.jpg);
+    background-position: 3px -10px;
+}
+
+.javi{
+    background-image: url(../img/09javi.jpg);
+    background-position: 2px -5px;
+}
+ 
+.edu{
+    background-image: url(../img/14eduardo.jpg);
+    background-position: 2px -10px;
+}
+
+.entrada{
+    height: 624px;
+    width: 536px;
+    margin: 17px;
+    float: left;
+}
+
+.imatge{
+    width: 536px;
+    height: 536px;
+    background:whitesmoke;    
+}
+
+.info{
+    width: 506px;
+    height: 58px;
+    padding: 15px;
+}
+
+.e01 .imatge{
+    background: url(../img/ifpagramimg_13.jpg);
+}
+
+.e02 .imatge{
+    background: url(../img/ifpagramimg_15.jpg);
+}
+
+.e03 .imatge{
+    background: url(../img/ifpagramimg_17.jpg);
+}
+
+.e04 .imatge{
+    background: url(../img/ifpagramimg_22.jpg);
+}
+
+.e05 .imatge{
+    background: url(../img/ifpagramimg_23.jpg);
+}
+
+.e06 .imatge{
+    background: url(../img/ifpagramimg_24.jpg);
+}
+
+.e07 .imatge{
+    background: url(../img/ifpagramimg_28.jpg);
+}
+
+.e08 .imatge{
+    background: url(../img/ifpagramimg_29.jpg);
+}
+
+.e09 .imatge{
+    background: url(../img/ifpagramimg_30.jpg);
+}
+
+.autor{
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    float: left;
+} 
+
+.e01 .autor{
+    background: url(../img/17silvana.jpg);
+    background-size: 96%;
+    background-position: 2px -9px;
+}
+
+.e02 .autor{
+    background: url(../img/15melanie.jpg);
+    background-size: 96%;
+    background-position: 2px -9px;
+}
+
+.e03 .autor{
+    background: url(../img/05mafer.jpg);
+    background-size: 96%;
+    background-position: 2px -9px;
+}
+
+.e04 .autor{
+    background: url(../img/07marc.jpg);
+    background-size: 96%;
+    background-position: 2px -9px;
+}
+
+.e05 .autor{
+    background: url(../img/09javi.jpg);
+    background-size: 96%;
+    background-position: 2px -9px;
+}
+
+.e06 .autor{
+    background: url(../img/10juanma.jpg);
+    background-size: 96%;
+    background-position: 2px -9px;
+}
+
+.e07 .autor{
+    background: url(../img/12mariam.jpg);
+    background-size: 96%;
+    background-position: 2px -9px;
+}
+
+.e08 .autor{
+    background: url(../img/14eduardo.jpg);
+    background-size: 96%;
+    background-position: 2px -9px;
+}
+
+.e09 .autor{
+    background: url(../img/11alicia.jpg);
+    background-size: 96%;
+    background-position: 2px -9px;
+}
+
+
+.esquerra{
+    height: 58px;
+    width: 50%;
+    float: left;
+}
+
+.dreta{
+    height: 50px;
+    width: 50%;
+    float: left;
+}
+
+.nomautor{
+    margin: 0px 0px 0px 60px;
+    font-weight: bold;
+    height: 28px;
+    line-height: 28px;
+}
+
+.horapubli{
+    margin: 0px 0px 0px 60px;
+    height: 28px;
+    color: gray;
+}
+
+.hamburguesa{
+    width: 18px;
+    height: 28px;
+    float: right;
+    text-align: center;
+    line-height: 18px;
+}
+
+.likes{
+    width: 28px;
+    height: 18px;
+    float: right;
+    background-image:url(../img/cor.png);
+    background-size: cover;
+    background-position:28px;
+    padding: 10px 0px 0px 0px;
+}
+
+input{
+  visibility: hidden;
+}
+
+.likes{
+  margin: 32px 0 0 0;
+  width: 16px;
+  height:16px;
+  background: url(https://i.etsystatic.com/36207257/r/il/a53a87/4638911741/il_1588xN.4638911741_rwfv.jpg);
+  background-size: 16px 16px;
+  position: relative;
+}
+
+.likes label{
+  display: block;
+  width: 16px;
+  height:16px;
+  visibility: visible;
+  position: absolute;
+  top: 0;
+  left: 0;
+  cursor:pointer;
+  opacity: 0;
+  background: url(https://upload.wikimedia.org/wikipedia/commons/8/86/A_perfect_SVG_heart.svg);
+  background-size:16px 16px;
+}
+
+.likes input:checked+label {
+  opacity:1;
+}
+
+
+.hits{
+    width: 100px;
+    height: 28px;
+    float: right;
+    text-align: right;
+    margin: 0px 5px 0px 0px;
+    line-height: 18px;
+}
+
+
+.principal {
+    height: 28px;
+    width: 200px;
+    margin:auto;
+    font-size: 0px;
+}
+
+.principal li {
+    width: 26px;
+    height: 26px;
+    margin: 1px 12px;
+    list-style: none;
+    display: inline-block;
+}
+
+.home{
+    background-image: url(../img/ifpagramimg_05.jpg);
+    background-size: cover;
+    background-position: 0px;
+}
+.search{
+    background-image: url(../img/ifpagramimg_05.jpg);
+    background-size: cover;
+    background-position: 142px;
+}
+
+.reels{
+    background-image: url(../img/ifpagramimg_05.jpg);
+    background-size: cover;
+    background-position: 81px;
+}
+
+.activity{
+    background-image: url(../img/ifpagramimg_05.jpg);
+    background-size: cover;
+    background-position: 26px;
+}

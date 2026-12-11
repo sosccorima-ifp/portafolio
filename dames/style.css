@@ -1,0 +1,74 @@
+.taulell{
+    height: 800px ;
+    width: 800px;
+    background: ivory;
+    border: maroon 10px solid;
+    margin: auto;
+}
+
+.filera{
+    height: 100px;
+    background-color: white;
+    font-size: 0px;
+}
+
+.casella{
+    height: 80px;
+    width: 80px;
+    background-color:black;
+    background-image:linear-gradient(45deg,white 30%,grey 100%);
+    display: inline-block;
+    padding: 10px;
+   
+}
+
+.fitxa{
+    width: 80px;
+    height: 80px;
+    background: lightblue;
+    background-image: radial-gradient(yellowgreen,green );
+    border-radius: 50%;
+    box-shadow:5px 5px 5px gray,inset 
+                -5px -5px 15px whitesmoke;
+}
+
+.filera:nth-child(odd) .casella:nth-child(odd){
+    background: white;
+    background-image:linear-gradient(45deg,white,grey)
+}
+
+.filera:nth-child(odd) .casella:nth-child(even){
+    background: black;
+    background-image:linear-gradient(45deg,#444, #000)
+}
+
+.filera:nth-child(even) .casella:nth-child(odd){
+    background: black;
+    background-image:linear-gradient(45deg,#444, #000)
+}  
+
+.filera:nth-child(even) .casella:nth-child(even){
+    background: white;
+    background-image:linear-gradient(45deg,white,grey)
+}
+
+
+.filera:nth-child(1) .fitxa,.filera:nth-child(2) .fitxa{
+    background:pink
+}
+
+
+.filera:nth-child(n+3) .fitxa{background-color: pink}
+.filera:nth-child(n+7) .fitxa{background-color: pink}
+
+.fitxa:hover{
+    background: lightyellow;
+    position:relative ;
+    top: 200px;
+}
+
+.filera:nth-child(n+7) .casella .fitxa:hover{
+    background: lightseagreen;
+    position:relative ;
+    top: -200px;
+}

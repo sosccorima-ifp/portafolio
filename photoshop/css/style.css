@@ -1,0 +1,275 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.logo{
+    width:200px;
+    height:200px;
+    background:#001E36;
+    border-radius:20%;
+    margin: 40px auto;
+}
+
+.ps{
+    font-size: 120px;
+    font-family: "Source Sans 3", sans-serif;
+    font-weight:bold;
+    text-align: center;
+    color: #31A8FF;
+    padding-top: 40px;
+}
+
+.filtres{
+    width: 1100px;
+    background: white;
+    margin: auto;
+}
+
+.efecte{
+    width: 200px;
+    height: 300px;
+    margin: 10px;
+    text-align: center;
+    float: left;
+}
+
+img{
+    width: 200px;
+}
+
+
+h1{
+    width: 1100px;
+    background: rgb(194, 189, 189);
+    font-size: 40px;
+    font-weight: 400px;
+    margin-bottom: 20px;
+}
+
+.desenfocar img{
+    filter: blur(10px);
+}
+
+.grisos img{
+    filter: grayscale(80%);
+}
+.ombra img{
+    filter: drop-shadow(10px 10px 10px blue); 
+}
+
+.sepia img{
+    filter: sepia(80%);
+}
+
+.lluminositat img{
+    filter: brightness(200%);
+}
+
+.contrast img{
+    filter: contrast(50%);
+}
+
+.to img{
+    filter:hue-rotate(20deg) ;
+}
+
+.invertir img{
+    filter: invert(100%)
+}
+
+.saturar img{
+    filter: saturate(200%);
+}
+
+.opacitat img{
+    filter: opacity(50%);
+}
+
+.fusio{
+    width: 1100px;
+    height: 700;
+}
+
+
+.contenidor{
+    overflow: hidden;
+}
+
+.fruita{
+    width: 200px;
+    height: 250px;
+    background-image: url(../img/frambuesa.png);
+    background-repeat: no-repeat;
+    background-size: 200px 200px;
+}
+
+.superposat{
+    width: 200px;
+    height: 250px;
+    background-image: url(../img/blue\ berry.png);
+    background-repeat: no-repeat;
+    background-size: 200px 200px;
+}
+
+.multiplicar .superposat{
+    mix-blend-mode: multiply;
+}
+
+.trama .superposat{
+    mix-blend-mode: screen;
+}
+
+.superposar .superposat{
+    mix-blend-mode: overlay;
+}
+
+.enfosquir .superposat{
+    mix-blend-mode: darken;
+}
+
+.aclarir .superposat{
+    mix-blend-mode: lighten;
+}
+
+.colormesfosc .superposat{
+    mix-blend-mode: color-dodge ;
+}
+
+.colormesclar .superposat{
+    mix-blend-mode:color-burn;
+}
+
+.llumintensa .superposat{
+    mix-blend-mode:hard-light;
+}
+
+.llumsuau .superposat{
+    mix-blend-mode: soft-light;
+}
+
+.diferencia .superposat{
+    mix-blend-mode: difference;
+}
+
+.exclusio .superposat{
+    mix-blend-mode:exclusion;
+}
+
+.to .superposat{
+    mix-blend-mode: hue;
+}
+
+.saturacio .superposat{
+    mix-blend-mode:saturation;
+}
+
+.color .superposat{
+    mix-blend-mode: color;
+}
+
+.lluminositat .superposat{
+    mix-blend-mode: luminosity;
+}
+
+/*Fem invisible el tirador */
+
+input[type=range] {
+-webkit-appearance:none;
+width: 50%;
+background: transparent;
+}
+
+input[type=range]::-webkit-slider-thumb {
+-webkit-appearance:none;
+}
+
+input[type=range]::focus {
+-webkit-appearance:none;
+}
+
+input[type=range]::-ms-track {
+width: 50%;
+cursor: pointer;
+}
+
+/*fem apareixer la maneta*/
+
+input[type=range]::-webkit-slider-thumb{
+  border: 1px solid #333;
+  height: 26px;
+  width: 16px;
+  border-radius: 1px;
+  background: yellow;
+  cursor:pointer;
+  box-shadow: 1px 1px 1px #000;
+  margin-top: -14px;
+
+}
+
+input[type=range]::-webkit-slider-runnable-track{
+  width: 50%;
+  height: 8.4px;
+  cursor: pointer;
+  box-shadow: 1px 1px 1px #000;
+  background: #3071a9;
+  border-radius: 1.3px;
+  border: 0.2px solid #010101;
+}
+
+input[type=range]::-moz-slider-thumb{
+  border: 1px solid #333;
+  height: 26px;
+  width: 16px;
+  border-radius: 1px;
+  background: yellow;
+  cursor:pointer;
+  box-shadow: 1px 1px 1px #000;
+  margin-top: -14px;
+
+}
+
+input[type=range]::-moz-slider-runnable-track{
+  width: 50%;
+  height: 8.4px;
+  cursor: pointer;
+  box-shadow: 1px 1px 1px #000;
+  background: #3071a9;
+  border-radius: 1.3px;
+  border: 0.2px solid #010101;
+}
+
+.interruptor{
+  width: 22px;
+  height: 15px;
+  background: #ccc;
+  position:relative;
+  border-radius: 7px;
+  border:1px solid #999;
+  margin: auto;
+}
+input[type=checkbox]{
+  visibility: hidden;
+}
+
+label{
+  display: block;
+  width:15px;
+  height:15px;
+  background:orange;
+  border-radius: 7.5px;
+  position: absolute;
+  top:0;
+  left:0;
+  box-shadow: 2px 0 2px grey;
+}
+
+input[type=checkbox]:checked+label{
+  display: block;
+  width: 15px;
+  height: 15px;
+  background:orange;
+  position: absolute;
+  top: 0;
+  left: 10px;
+  box-shadow:-2px 0 2px grey;
+}
