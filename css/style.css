@@ -1,3 +1,34 @@
 body{
+    background: ;
+}
+.cap{
+    height: 300px;
     background: orangered;
+}
+
+.cos{
+    height: 1000px;
+    background: powderblue;
+}
+
+.peu{
+    height: 200px;
+    background: bisque;
+}
+
+ul{
+    width: 1000px;
+    padding: 0;
+    margin: auto;
+    background: green;
+    overflow: hidden;
+    text-align: center;
+}
+
+ul a{
+    display:inline-block;
+    width: 200px;
+    height: 200px;
+    background:  yellowgreen;
+    margin: 10px;
 }

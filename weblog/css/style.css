@@ -2,7 +2,6 @@ body{
     background: rgb(245, 226, 229);
     text-align: center;
     font-family: "Noto Sans Chakma", sans-serif;
-    background-image: url('../img/Aura.jpeg');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -102,7 +101,7 @@ a{
 }
 
 a:hover{
-    background: yellow;
+    background: rgb(156, 105, 113);
     display: block;
 }
 
